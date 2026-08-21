@@ -1,6 +1,12 @@
-## **Customer Service Chatbot API** 🚀
+# Multi-Agent Customer Service API
 
-This project is a customer service chatbot handling inquiries via specialized agents (Sales, Technical Support, Customer Support). It integrates LLMs (GPT-4), follows a hybrid policy approach (strict enforcement + RAG retrieval), and is accessible via a REST API.
+A policy-aware FastAPI service that coordinates specialized Sales, Technical Support, and Customer Support agents. It combines GPT-powered responses with deterministic policy enforcement, RAG-based policy retrieval, persistent conversations, and containerized PostgreSQL infrastructure.
+
+> **Portfolio project by [Raul Salles de Padua](https://www.linkedin.com/in/raulpadua)** — AI Engineering & Product Leader focused on production Agentic AI, AI agents, RAG, recommender systems, AI platforms, and measurable business impact.
+>
+> **Recruiter snapshot:** A modular multi-agent backend demonstrating agent routing, hybrid deterministic-and-RAG governance, REST API design, persistence, Docker deployment, and unit/integration testing.
+>
+> **Keywords:** Multi-agent systems · AI agents · Agentic AI · RAG · AI governance · FastAPI · PostgreSQL · ChromaDB · Docker · REST API
 
 ## 📌 **Features** 
 	•	Specialized Agents: Sales, Technical Support, and Customer Support
